@@ -1,0 +1,15 @@
+package Herencia.Casa.Notificacion;
+
+public class NotificacionPush extends Notificacion {
+    private String aplicacion;
+
+    public NotificacionPush(String destinatario, String mensaje, String aplicacion) {
+        super(destinatario, mensaje);
+        this.aplicacion = aplicacion;
+    }
+
+    @Override
+    public String generarMensaje() {
+        return "[PUSH] App: " + aplicacion + " | Para: " + getDestinatario() + " | Mensaje: " + getMensaje();
+    }
+}
